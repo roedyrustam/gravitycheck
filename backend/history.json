@@ -1,0 +1,203 @@
+[
+  {
+    "email": "roedyrustam.id@gmail.com",
+    "model_name": "Gemini 1.5 Flash",
+    "tokens_used": 32990,
+    "tokens_limit": 50000,
+    "estimated_cost_usd": 0.03,
+    "last_updated": "2026-02-23 22:08:35",
+    "usage_history": [
+      {
+        "date": "2026-02-17",
+        "used": 1187
+      },
+      {
+        "date": "2026-02-18",
+        "used": 1083
+      },
+      {
+        "date": "2026-02-19",
+        "used": 2714
+      },
+      {
+        "date": "2026-02-20",
+        "used": 4618
+      },
+      {
+        "date": "2026-02-21",
+        "used": 2616
+      },
+      {
+        "date": "2026-02-22",
+        "used": 4093
+      },
+      {
+        "date": "2026-02-23",
+        "used": 5478
+      }
+    ],
+    "action_timeline": [
+      {
+        "timestamp": "20:15",
+        "action": "API Discovery",
+        "tokens": 287
+      },
+      {
+        "timestamp": "19:38",
+        "action": "Code Implementation",
+        "tokens": 539
+      },
+      {
+        "timestamp": "19:16",
+        "action": "Code Implementation",
+        "tokens": 2214
+      },
+      {
+        "timestamp": "19:11",
+        "action": "Terminal Execution",
+        "tokens": 827
+      },
+      {
+        "timestamp": "17:50",
+        "action": "Code Implementation",
+        "tokens": 1905
+      }
+    ],
+    "status": "Active",
+    "refresh_in_seconds": 10285
+  },
+  {
+    "email": "roedyrustam.id@gmail.com",
+    "model_name": "Gemini 2.0 Pro",
+    "tokens_used": 17125,
+    "tokens_limit": 100000,
+    "estimated_cost_usd": 0.03,
+    "last_updated": "2026-02-23 22:08:30",
+    "usage_history": [
+      {
+        "date": "2026-02-17",
+        "used": 3540
+      },
+      {
+        "date": "2026-02-18",
+        "used": 8310
+      },
+      {
+        "date": "2026-02-19",
+        "used": 13122
+      },
+      {
+        "date": "2026-02-20",
+        "used": 13825
+      },
+      {
+        "date": "2026-02-21",
+        "used": 13887
+      },
+      {
+        "date": "2026-02-22",
+        "used": 9358
+      },
+      {
+        "date": "2026-02-23",
+        "used": 5754
+      }
+    ],
+    "action_timeline": [
+      {
+        "timestamp": "21:32",
+        "action": "API Discovery",
+        "tokens": 3947
+      },
+      {
+        "timestamp": "18:39",
+        "action": "API Discovery",
+        "tokens": 1630
+      },
+      {
+        "timestamp": "18:30",
+        "action": "API Discovery",
+        "tokens": 4239
+      },
+      {
+        "timestamp": "17:37",
+        "action": "Browser Research",
+        "tokens": 1164
+      },
+      {
+        "timestamp": "17:27",
+        "action": "API Discovery",
+        "tokens": 2602
+      }
+    ],
+    "status": "Active",
+    "refresh_in_seconds": 10290
+  },
+  {
+    "email": "roedyrustam.id@gmail.com",
+    "model_name": "Claude 3.5 Sonnet",
+    "tokens_used": 44428,
+    "tokens_limit": 100000,
+    "estimated_cost_usd": 0.11,
+    "last_updated": "2026-02-23 22:07:30",
+    "usage_history": [
+      {
+        "date": "2026-02-17",
+        "used": 16757
+      },
+      {
+        "date": "2026-02-18",
+        "used": 15810
+      },
+      {
+        "date": "2026-02-19",
+        "used": 5823
+      },
+      {
+        "date": "2026-02-20",
+        "used": 3027
+      },
+      {
+        "date": "2026-02-21",
+        "used": 11437
+      },
+      {
+        "date": "2026-02-22",
+        "used": 2896
+      },
+      {
+        "date": "2026-02-23",
+        "used": 10037
+      }
+    ],
+    "action_timeline": [
+      {
+        "timestamp": "21:56",
+        "action": "Browser Research",
+        "tokens": 5192
+      },
+      {
+        "timestamp": "20:13",
+        "action": "Terminal Execution",
+        "tokens": 5623
+      },
+      {
+        "timestamp": "18:21",
+        "action": "Code Implementation",
+        "tokens": 3375
+      },
+      {
+        "timestamp": "17:28",
+        "action": "System Analysis",
+        "tokens": 6066
+      },
+      {
+        "timestamp": "17:07",
+        "action": "Browser Research",
+        "tokens": 1678
+      }
+    ],
+    "status": "Active",
+    "refresh_in_seconds": 10350
+  }
+]

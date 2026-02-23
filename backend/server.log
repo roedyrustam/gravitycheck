@@ -1,0 +1,35 @@
+INFO:     Started server process [26816]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8005 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65371 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63881 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63884 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53962 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53964 - "GET /models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53966 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61531 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61534 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61535 - "GET /models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55507 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55275 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57484 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63817 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52234 - "GET /models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52235 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62778 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56264 - "GET /models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56266 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56268 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56936 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60921 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55863 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59902 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62231 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58610 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58611 - "GET /models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64264 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64775 - "GET /history HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64776 - "GET /models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59767 - "GET /system/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57432 - "GET /system/health HTTP/1.1" 200 OK
